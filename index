@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookPro Solutions | Bookkeeping & Business Support</title>
+
+    <meta name="description" content="Professional Bookkeeping, Accounting Support, Data Entry, and Cold Calling Services.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+    <nav class="container">
+
+        <h2 class="logo">BookPro</h2>
+
+        <ul class="nav-links">
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#services">Services</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<section id="home" class="hero">
+
+    <div class="container">
+
+        <h1>Professional Bookkeeping & Business Support</h1>
+
+        <p>
+            Helping businesses stay organized through accurate bookkeeping,
+            accounting support, data entry, and cold calling services.
+        </p>
+
+        <a href="#contact" class="btn">
+            Get Free Consultation
+        </a>
+
+    </div>
+
+</section>
+
+<section id="about" class="about">
+
+<div class="container">
+
+<h2>About Us</h2>
+
+<p>
+
+We help businesses simplify their financial and administrative operations through dependable bookkeeping, accounting support, data entry, and customer outreach services.
+
+Our goal is to save you time so you can focus on growing your business.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<div class="container">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Bookkeeping</h3>
+
+<p>
+
+Daily Transactions
+
+<br>
+
+Bank Reconciliation
+
+<br>
+
+Accounts Payable
+
+<br>
+
+Accounts Receivable
+
+<br>
+
+Expense Tracking
+
+<br>
+
+Financial Reports
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Accounting Support</h3>
+
+<p>
+
+QuickBooks
+
+<br>
+
+Invoices
+
+<br>
+
+Payroll Support
+
+<br>
+
+Financial Records
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Data Entry</h3>
+
+<p>
+
+CRM Updates
+
+<br>
+
+Excel Reports
+
+<br>
+
+Spreadsheet Management
+
+<br>
+
+Database Maintenance
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Cold Calling</h3>
+
+<p>
+
+Lead Generation
+
+<br>
+
+Appointment Setting
+
+<br>
+
+Customer Follow-up
+
+<br>
+
+Prospect Qualification
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="container">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input
+type="text"
+placeholder="Your Name"
+required>
+
+<input
+type="email"
+placeholder="Email Address"
+required>
+
+<textarea
+placeholder="How can we help?"
+rows="6"
+required></textarea>
+
+<button type="submit" class="btn">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>
+
+© 2026 BookPro Solutions.
+
+All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
